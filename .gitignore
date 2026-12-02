@@ -1,0 +1,8 @@
+target/
+bin/
+obj/
+.vs/
+.idea/
+nbproject/private/
+*.user
+~$*.docx
